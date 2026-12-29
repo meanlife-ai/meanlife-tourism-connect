@@ -1,0 +1,10 @@
+[
+ {"name": "Port Safran", "region": "Demo Coast", "occupancy": 58},
+ {"name": "Tadert Bay", "region": "Demo Coast", "occupancy": 47},
+ {"name": "Bab Zellij", "region": "Demo North", "occupancy": 55},
+ {"name": "Azrou Blue", "region": "Demo North", "occupancy": null},
+ {"name": "Ksar Amber", "region": "Demo South", "occupancy": 41},
+ {"name": "Dune Oasis", "region": "Demo South", "occupancy": 38},
+ {"name": "Cedar Pass", "region": "Demo Mountains", "occupancy": null},
+ {"name": "Medina Rosa", "region": "Demo Centre", "occupancy": 69}
+]

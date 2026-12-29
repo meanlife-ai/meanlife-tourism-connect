@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Tourism Connect demo | MEANLIFE AI</title>
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header><p class="brand">MEANLIFE <i>AI</i></p><p class="chip">Demo: all names and figures are fictional</p></header>
+<main>
+  <h1>Which tours already stop near this house?</h1>
+  <p>Choose a guesthouse. The demo reads 12 invented tours and shows where an agency may need another place to stay.</p>
+  <label for="house">Guesthouse</label>
+  <select id="house"></select>
+  <p id="summary" role="status"></p>
+  <div id="openings"></div>
+  <p class="note">These openings are hypotheses. They prove neither demand nor a free room: only the agency and the house can confirm. This page uses two simple rules. The private app uses more.</p>
+  <noscript>This demo needs JavaScript.</noscript>
+</main>
+<script src="demo.js"></script>
+</body>
+</html>

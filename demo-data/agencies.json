@@ -1,0 +1,9 @@
+[
+ {"slug": "demo-agency-01", "name": "Example Trails", "country": "FR", "language": "fr", "website": "https://example.com/demo-agency-01"},
+ {"slug": "demo-agency-02", "name": "Sample Voyages", "country": "FR", "language": "fr", "website": "https://example.com/demo-agency-02"},
+ {"slug": "demo-agency-03", "name": "Demo Wander", "country": "UK", "language": "en", "website": "https://example.com/demo-agency-03"},
+ {"slug": "demo-agency-04", "name": "Example Small Groups", "country": "UK", "language": "en", "website": "https://example.com/demo-agency-04"},
+ {"slug": "demo-agency-05", "name": "Muster Reisen Demo", "country": "DE", "language": "de", "website": "https://example.com/demo-agency-05"},
+ {"slug": "demo-agency-06", "name": "Voorbeeld Tours Demo", "country": "NL", "language": "nl", "website": "https://example.com/demo-agency-06"},
+ {"slug": "demo-agency-07", "name": "Viajes Ejemplo Demo", "country": "ES", "language": "es", "website": "https://example.com/demo-agency-07"}
+]
