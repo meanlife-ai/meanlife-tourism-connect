@@ -2,6 +2,8 @@
 
 **Aide les petites maisons d’hôtes marocaines à trouver des agences de voyages dont les circuits passent déjà par leur ville.**
 
+[![Essayer la démonstration](docs/try-live-demo.svg)](https://meanlife-ai.github.io/meanlife-tourism-connect/demo/)
+
 [English version](README.md) · [Architecture (anglais)](docs/ARCHITECTURE.md) · [Étude de cas (anglais)](docs/CASE_STUDY.md)
 
 > **Statut : validation commerciale.** L’application fonctionne comme prototype local. Il n’y a encore ni client, ni partenaire, ni réservation, ni revenu. Les premiers contacts sont prévus à partir du 4 janvier 2027. Un pilote commence seulement après un accord écrit.
@@ -24,7 +26,7 @@ Un essai gratuit de 30 jours après un accord écrit, puis un service mensuel à
 
 ## Essayer la démonstration
 
-Dans le dossier du dépôt, lancer `python -m http.server 8000`, puis ouvrir `http://localhost:8000/demo/`. La page est en anglais et n’utilise que des données inventées.
+**[Ouvrir la démonstration en ligne](https://meanlife-ai.github.io/meanlife-tourism-connect/demo/)**. La page est en anglais et n’utilise que des données inventées.
 
 ## Confidentialité
 

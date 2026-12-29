@@ -2,6 +2,8 @@
 
 **Helps small Moroccan guesthouses find travel agencies whose tours already stop in their town.**
 
+[![Try Live Demo](docs/try-live-demo.svg)](https://meanlife-ai.github.io/meanlife-tourism-connect/demo/)
+
 [Version française](README.fr.md) · [Architecture](docs/ARCHITECTURE.md) · [Case study](docs/CASE_STUDY.md)
 
 > **Status: business validation.** The app works as a local prototype. There are no clients, partners, bookings or revenue yet. Outreach is planned from 4 January 2027. A pilot starts only after a written agreement.
@@ -31,7 +33,9 @@ The app has no function that sends a message. A person approves each text and ma
 
 ## Try the demo
 
-The small demo in `demo/` runs in a browser with invented data only.
+**[Open the live demo](https://meanlife-ai.github.io/meanlife-tourism-connect/demo/)**. It runs in your browser with invented data only, stores nothing and sends nothing.
+
+To run it on your own computer:
 
 ```
 python -m http.server 8000

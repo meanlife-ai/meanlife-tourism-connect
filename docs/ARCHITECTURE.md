@@ -27,7 +27,7 @@ Automated tests cover the calculations, the input checks, the approval rules and
 
 ## Public demo
 
-The page in `demo/` uses two simple rules on invented data. It loads nothing from outside, stores nothing and sends nothing.
+The [live demo](https://meanlife-ai.github.io/meanlife-tourism-connect/demo/) is a static page on GitHub Pages. It uses two simple rules on invented data. It loads nothing from outside, stores nothing and sends nothing.
 
 ## Limits
 

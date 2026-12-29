@@ -11,10 +11,12 @@ h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.2;margin:20px 0 12px}
 main>p{color:var(--soft)}
 label{display:block;font-weight:600;margin:24px 0 6px}
 select{width:100%;max-width:440px;font:inherit;color:#fff;background:var(--card);border:1px solid #48627A;border-radius:10px;padding:11px}
-select:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 #summary{color:#fff;font-size:1.1rem;font-weight:600}
 article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:14px 0}
 article h2{font-size:1.1rem;margin:0 0 6px}
 article p{margin:0 0 8px;color:var(--soft)}
 summary{cursor:pointer;color:var(--green)}
 main>.note{font-size:.95rem;border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
+a{color:var(--green);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:8px 28px}
